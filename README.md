@@ -4,8 +4,8 @@
 This project detects fraudulent credit card transactions using machine learning techniques like fuzzy logic and neural networks.
 
 ## Technologies Used
-- Python
-- Machine Learning
+- Java
+- MySQL
 - Data Analysis
 
 ## Features
